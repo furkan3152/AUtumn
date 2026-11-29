@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T08:46:06.975Z",
+  "generatedAt": "2026-11-29T21:16:17.795Z",
   "chainId": 42220,
   "rpc": "https://forno.celo.org",
   "goldBuyer": "0xB279c4380557b319C42ef3B023Ac8C8b2d64B6A0",
   "fromBlock": "83395551",
-  "toBlock": "84041093",
-  "toBlockTime": "2026-11-29T08:44:11.000Z",
+  "toBlock": "84086105",
+  "toBlockTime": "2026-11-29T21:14:23.000Z",
   "teamWallets": {
     "0x53180bbC54Bc9561c08805ca4832be85345fF535": "team deployer/test",
     "0x15855ae2E04Fd00eFA45cB70D2C29E5777925429": "team owner test",
@@ -21,22 +21,22 @@
     "0x0B479179781640C1C62FE845dCAab1689CB4985C"
   ],
   "totals": {
-    "purchases": 18,
+    "purchases": 19,
     "teamPurchases": 6,
-    "nonTeamPurchases": 12,
+    "nonTeamPurchases": 13,
     "uniqueBuyers": 9,
     "uniqueNonTeamBuyers": 3,
     "repeatNonTeamBuyers": 3,
     "nonTeamAltanaBuyers": 3,
-    "nonTeamPurchasesWithAutumnSession": 12,
-    "volumeUsdtIn": "44",
-    "volumeXaut0Out": "0.012229",
-    "nonTeamVolumeUsdtIn": "38",
-    "nonTeamVolumeXaut0Out": "0.010547",
-    "purchasesCreditedByVerifyTx": 15,
-    "purchasesSentByAgentWallet": 15,
+    "nonTeamPurchasesWithAutumnSession": 13,
+    "volumeUsdtIn": "45",
+    "volumeXaut0Out": "0.012501",
+    "nonTeamVolumeUsdtIn": "39",
+    "nonTeamVolumeXaut0Out": "0.010819",
+    "purchasesCreditedByVerifyTx": 16,
+    "purchasesSentByAgentWallet": 16,
     "purchasesSentByAltanaRelay": 2,
-    "purchasesWithTagInInnerCalls": 17,
+    "purchasesWithTagInInnerCalls": 18,
     "conversions": 16,
     "nonTeamConversions": 11,
     "conversionVolumeUsdt": "58.837954",
@@ -929,6 +929,58 @@
         "token": "0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e",
         "amount": "17453",
         "maxAmount": "17453",
+        "recipient": "0xaF089b4ECA94A4B2f51D8F5668cFf244f2c6C4bC"
+      },
+      "attribution": {
+        "tag": "celo_c24c5a65e5a3",
+        "outerCalldataEndsWithTag": true,
+        "tagOccurrencesInCalldata": 3,
+        "innerCalls": 2,
+        "innerCallsTagged": 2,
+        "verifyTx": {
+          "codes": [
+            "celo_c24c5a65e5a3"
+          ],
+          "schemaId": 0
+        },
+        "verifyTxCreditsUs": true
+      }
+    },
+    {
+      "block": "84071168",
+      "time": "2026-11-29T17:05:26.000Z",
+      "txHash": "0xa05d1b59c1018de9289e7de29c49aff12944a8a6dbdf3a3892bfcbb8fec82e92",
+      "celoscan": "https://celoscan.io/tx/0xa05d1b59c1018de9289e7de29c49aff12944a8a6dbdf3a3892bfcbb8fec82e92",
+      "buyer": "0xe6327047575F4565a33c8F2d3FF4600493129A0e",
+      "team": null,
+      "usdtIn": "1000000",
+      "xaut0Out": "272",
+      "usdtIn_display": "1",
+      "xaut0Out_display": "0.000272",
+      "txFrom": "0x0b5B7ec235F2291396c63F4afc96599B4F70a9Dd",
+      "sentBy": "Autumn agent wallet",
+      "txTo": "0xAF140d0416A994Aebb3fA6212B16CE6700f09751",
+      "route": "Altana Orchestrator intent",
+      "buyerKind": "Altana wallet",
+      "buyerActiveAutumnSessions": 1,
+      "signingKey": {
+        "keyHash": "0xf4880e1b027fc0e7ebb954e995178674310d04d421db239f24da2184172e7d79",
+        "superAdmin": false,
+        "autumnAllowlist": true,
+        "allowlistReadFrom": "purchase block",
+        "spend": [
+          {
+            "token": "0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e",
+            "period": 2,
+            "limit": "1050000"
+          }
+        ],
+        "statusNow": "active"
+      },
+      "relayFee": {
+        "token": "0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e",
+        "amount": "18135",
+        "maxAmount": "18135",
         "recipient": "0xaF089b4ECA94A4B2f51D8F5668cFf244f2c6C4bC"
       },
       "attribution": {
