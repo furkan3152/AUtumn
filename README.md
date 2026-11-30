@@ -30,9 +30,12 @@ goes straight to your own wallet. One passkey tap stops it.
 ## Who uses it
 
 Autumn is built in Van, Turkey, where buying a few grams of gold at a time
-is how many people save. Its first users outside the team each created their
-own passkey wallet in the app and granted the agent a capped key; the gold
-goes to their wallet, not ours.
+is how many people save. Its first users outside the team already saved in
+gold. Talking to us, they described gold as the money they trust most over
+the long run, and buying a little at a time, rather than all at once, as the
+better way to build savings. Autumn does that for them: each created their
+own passkey wallet in the app and granted the agent a capped key, and the
+gold goes to their wallet, not ours.
 
 | User | Wallet | What the chain shows |
 |---|---|---|
