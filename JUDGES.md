@@ -44,7 +44,7 @@ sent by the agent wallet to Altana's Orchestrator with our ERC-8021 tag
 | A session key a person grants | The plan the owner picks becomes the grant: cap per UTC day or week (amount plus a 0.05 USD₮ fee allowance), allowlist `USD₮.approve` and `GoldBuyer.buy` (plus the Orchestrator entry Altana adds), expiry 12 weeks | Grant [`0xfef8…263b`](https://celoscan.io/tx/0xfef8bc0df856fdecdd66788c48a3c702fb6957bfd601060a8fc30f717beb263b) |
 | Limits enforced onchain | Over-cap and outside-allowlist attempts are refused before anything is sent | [docs/mainnet-results.md](docs/mainnet-results.md), refusals |
 | The person can revoke | "Stop the agent" sends one revoke, approved with the passkey; later purchases are refused | Revoke [`0xd447…72f5`](https://celoscan.io/tx/0xd447908bd5e96c246ec46435c462a5f41309794588c15ecc5a6f841629f672f5) |
-| Real use | Wallets outside the team run their own plans on mainnet | [docs/usage.md](docs/usage.md) (team wallets are flagged and not counted) |
+| Real use by named users | Musab ([@lynchinozoglu](https://x.com/lynchinozoglu)), [@sayghostgirl_](https://x.com/sayghostgirl_) and [@azaztrader01](https://x.com/azaztrader01) run their own plans from their own passkey wallets on mainnet, each with repeat purchases | [Who uses it](README.md#who-uses-it) and [docs/usage.md](docs/usage.md) (team wallets are flagged and not counted) |
 | ERC-8004 identity | Registered from the agent wallet | [Agent #10098](https://8004scan.io/agents/celo/10098) |
 
 ## 4. Where to look in the code
