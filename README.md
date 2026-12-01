@@ -18,14 +18,23 @@ see [docs/passkeys.md](docs/passkeys.md))
 | Usage | [docs/usage.md](docs/usage.md), generated from Celo mainnet |
 | Tests | More than 350, no secrets needed ([Run it yourself](#run-it-yourself)) |
 
-## Who it is for
+## What it does, for whom, and why
 
-Saving in gold is a habit for many families, in Turkey and elsewhere: a
-little every week, kept for years. Doing it onchain today means remembering
-to buy, paying attention to the price and handing a bot full control of a
-wallet. Autumn keeps the habit and removes the trust: the agent can only buy
-gold, only up to the cap you chose, only until the key expires, and the gold
-goes straight to your own wallet. One passkey tap stops it.
+**Autumn buys a little gold for you every day or week, from your own
+passkey wallet, through an agent that can only do that.** It is for people
+who already save by buying gold a little at a time, as many families in
+Turkey do, and want it to happen on its own without handing anyone their
+money.
+
+How it compares with the ways this is done today:
+
+| | Buying by hand (exchange or jeweller) | A trading bot with your key | Autumn |
+|---|---|---|---|
+| Who remembers to buy | You, every time | The bot | The agent, on your schedule |
+| Who holds the money | The exchange, or cash at home | The bot can move everything | Your own wallet; the agent's key is capped and expires |
+| What the agent can do | Nothing | Anything the key allows | Approve USD₮ and call `GoldBuyer.buy`, up to your cap per day or week |
+| Stopping it | Stop buying | Revoke an API key or move funds | One passkey tap revokes the key onchain |
+| Cost per purchase | Exchange or shop spread | Varies | The pool's 0.3% plus Altana's fee (at most the 0.05 USD₮ allowance per buy); Autumn pays the gas |
 
 ## Who uses it
 
@@ -34,14 +43,20 @@ is how many people save. Its first users outside the team already saved in
 gold. Talking to us, they described gold as the money they trust most over
 the long run, and buying a little at a time, rather than all at once, as the
 better way to build savings. Autumn does that for them: each created their
-own passkey wallet in the app and granted the agent a capped key, and the
-gold goes to their wallet, not ours.
+own passkey wallet in the app, funded it from their own addresses (none of
+them a team wallet), and granted the agent a capped key; the gold goes to
+their wallet, not ours.
+
+The job the agent does for them: it buys their gold on schedule, so they no
+longer open an exchange, watch the price or remember to buy. One passkey
+approval replaces a purchase by hand every day or week for 12 weeks.
 
 | User | Wallet | What the chain shows |
 |---|---|---|
 | Musab ([@lynchinozoglu](https://x.com/lynchinozoglu)) | [`0x65B6…1140`](https://celoscan.io/address/0x65B6Be7f24aB649267A4F2e5Ac4fBf1b16B31140) | Five purchases, 22 to 25 November |
 | GhostCrypto ([@sayghostgirl_](https://x.com/sayghostgirl_), [LinkedIn](https://www.linkedin.com/in/enis-%C3%A7avu%C5%9Fo%C4%9Flu-6a2229404/)) | [`0xe632…9A0e`](https://celoscan.io/address/0xe6327047575F4565a33c8F2d3FF4600493129A0e) | A purchase every day from 24 November |
 | azaztrader ([@azaztrader01](https://x.com/azaztrader01), [LinkedIn](https://www.linkedin.com/in/ozan-%C3%BCrper-b36080213/)) | [`0x3B89…A4f7`](https://celoscan.io/address/0x3B891415513d4Ac18E671D4733a8f11A0Fb6A4f7) | Two purchases, 23 and 24 November |
+| Duygu Sergi ([@duygusergi](https://x.com/duygusergi), [LinkedIn](https://www.linkedin.com/in/duygusergi/)) | [`0x132c…57d1`](https://celoscan.io/address/0x132cB6f36f69ca96E5aEb84988DF03184F2957d1) | An 8 USD₮ daily plan from 1 December; first purchase [`0xa018…5d42`](https://celoscan.io/tx/0xa018c500c6111950d6e163a988abeebc638e842d299bd7555aa2dc0558cd5d42) |
 
 Every purchase, with its date, amount and whether Celo's `verifyTx` credits
 it to our tag, is in [docs/usage.md](docs/usage.md).

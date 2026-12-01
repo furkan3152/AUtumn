@@ -17,8 +17,10 @@ type State = { started?: boolean; lastHour?: number; running?: boolean };
 const g = globalThis as unknown as { __autumnScheduler?: State };
 const state: State = (g.__autumnScheduler ??= {});
 
+// The tick report carries bigints (the block number), which JSON.stringify
+// rejects; without this, every tick was logged as failed and retried.
 function log(msg: string, extra: Record<string, unknown> = {}) {
-  console.log(JSON.stringify({ msg, ...extra }));
+  console.log(JSON.stringify({ msg, ...extra }, (_k, v) => (typeof v === "bigint" ? v.toString() : v)));
 }
 
 async function runTick(hour: number) {

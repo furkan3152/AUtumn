@@ -10,12 +10,22 @@ linked explorers. Numbers that change every day (purchases, buyers, volume)
 are not repeated here: they live in [docs/usage.md](docs/usage.md), which
 `node scripts/proof.mjs` regenerates from the chain.
 
+## The track's four criteria, and where to check each
+
+| Criterion | What Autumn shows | Where to check |
+|---|---|---|
+| Quality of execution | Grant, purchases, refusals and revoke on Celo mainnet; the app, agent and contract are in this repo, with more than 350 tests | Sections 1, 2 and 5 below; [docs/mainnet-results.md](docs/mainnet-results.md) |
+| Clear value proposition | It buys gold on a schedule from the owner's own passkey wallet, through a key that can only buy, up to a cap, until it expires | [What it does, for whom, and why](README.md#what-it-does-for-whom-and-why) |
+| Tagged onchain activity from independent users | Every purchase is listed with its buyer, sender and whether `verifyTx` credits our tag; team wallets are flagged and not counted; repeat buyers are counted separately | [docs/usage.md](docs/usage.md), regenerated from the chain by `node scripts/proof.mjs` |
+| A named user and a real job done | Named users with their X and LinkedIn profiles and wallets; the agent buys their gold on schedule, so they no longer buy by hand | [Who uses it](README.md#who-uses-it) |
+
 ## 1. Use it (5 minutes)
 
 1. Open https://autumngold.app and create a wallet with a passkey. There is
    no seed phrase.
-2. Deposit USD₮ and some CELO (the app shows how much CELO Altana's KeyStore
-   registration needs), pick a plan, and approve it with the passkey.
+2. Deposit USD₮, or CELO and convert part of it to USD₮ on the Convert
+   screen (the app shows how much CELO Altana's KeyStore registration
+   needs), pick a plan, and approve it with the passkey.
 3. Open "Onchain proof": the agent key, the calls it may make, its cap and
    expiry, and the agent's ERC-8004 identity, all read from Celo.
 4. Wait for the agent's purchase in Activity, then try "Stop the agent" and
@@ -44,7 +54,7 @@ sent by the agent wallet to Altana's Orchestrator with our ERC-8021 tag
 | A session key a person grants | The plan the owner picks becomes the grant: cap per UTC day or week (amount plus a 0.05 USD₮ fee allowance), allowlist `USD₮.approve` and `GoldBuyer.buy` (plus the Orchestrator entry Altana adds), expiry 12 weeks | Grant [`0xfef8…263b`](https://celoscan.io/tx/0xfef8bc0df856fdecdd66788c48a3c702fb6957bfd601060a8fc30f717beb263b) |
 | Limits enforced onchain | Over-cap and outside-allowlist attempts are refused before anything is sent | [docs/mainnet-results.md](docs/mainnet-results.md), refusals |
 | The person can revoke | "Stop the agent" sends one revoke, approved with the passkey; later purchases are refused | Revoke [`0xd447…72f5`](https://celoscan.io/tx/0xd447908bd5e96c246ec46435c462a5f41309794588c15ecc5a6f841629f672f5) |
-| Real use by named users | Musab ([@lynchinozoglu](https://x.com/lynchinozoglu)), [@sayghostgirl_](https://x.com/sayghostgirl_) and [@azaztrader01](https://x.com/azaztrader01) run their own plans from their own passkey wallets on mainnet, each with repeat purchases | [Who uses it](README.md#who-uses-it) and [docs/usage.md](docs/usage.md) (team wallets are flagged and not counted) |
+| Real use by named users | The users listed in [Who uses it](README.md#who-uses-it) run their own plans from their own passkey wallets on mainnet, with repeat purchases | [Who uses it](README.md#who-uses-it) and [docs/usage.md](docs/usage.md) (team wallets are flagged and not counted) |
 | ERC-8004 identity | Registered from the agent wallet | [Agent #10098](https://8004scan.io/agents/celo/10098) |
 
 ## 4. Where to look in the code

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T06:05:32.112Z",
+  "generatedAt": "2026-12-01T17:00:38.466Z",
   "chainId": 42220,
   "rpc": "https://forno.celo.org",
   "goldBuyer": "0xB279c4380557b319C42ef3B023Ac8C8b2d64B6A0",
   "fromBlock": "83395551",
-  "toBlock": "84204219",
-  "toBlockTime": "2026-12-01T06:02:57.000Z",
+  "toBlock": "84243519",
+  "toBlockTime": "2026-12-01T16:57:57.000Z",
   "teamWallets": {
     "0x53180bbC54Bc9561c08805ca4832be85345fF535": "team deployer/test",
     "0x15855ae2E04Fd00eFA45cB70D2C29E5777925429": "team owner test",
@@ -21,26 +21,26 @@
     "0x0B479179781640C1C62FE845dCAab1689CB4985C"
   ],
   "totals": {
-    "purchases": 20,
+    "purchases": 21,
     "teamPurchases": 6,
-    "nonTeamPurchases": 14,
-    "uniqueBuyers": 9,
-    "uniqueNonTeamBuyers": 3,
+    "nonTeamPurchases": 15,
+    "uniqueBuyers": 10,
+    "uniqueNonTeamBuyers": 4,
     "repeatNonTeamBuyers": 3,
-    "nonTeamAltanaBuyers": 3,
-    "nonTeamPurchasesWithAutumnSession": 14,
-    "volumeUsdtIn": "46",
-    "volumeXaut0Out": "0.012775",
-    "nonTeamVolumeUsdtIn": "40",
-    "nonTeamVolumeXaut0Out": "0.011093",
-    "purchasesCreditedByVerifyTx": 17,
-    "purchasesSentByAgentWallet": 17,
+    "nonTeamAltanaBuyers": 4,
+    "nonTeamPurchasesWithAutumnSession": 15,
+    "volumeUsdtIn": "54",
+    "volumeXaut0Out": "0.014985",
+    "nonTeamVolumeUsdtIn": "48",
+    "nonTeamVolumeXaut0Out": "0.013303",
+    "purchasesCreditedByVerifyTx": 18,
+    "purchasesSentByAgentWallet": 18,
     "purchasesSentByAltanaRelay": 2,
-    "purchasesWithTagInInnerCalls": 19,
-    "conversions": 16,
-    "nonTeamConversions": 11,
-    "conversionVolumeUsdt": "58.837954",
-    "nonTeamConversionVolumeUsdt": "57.171371"
+    "purchasesWithTagInInnerCalls": 20,
+    "conversions": 17,
+    "nonTeamConversions": 12,
+    "conversionVolumeUsdt": "139.608631",
+    "nonTeamConversionVolumeUsdt": "137.942048"
   },
   "purchases": [
     {
@@ -1049,6 +1049,58 @@
         },
         "verifyTxCreditsUs": true
       }
+    },
+    {
+      "block": "84243423",
+      "time": "2026-12-01T16:56:21.000Z",
+      "txHash": "0xa018c500c6111950d6e163a988abeebc638e842d299bd7555aa2dc0558cd5d42",
+      "celoscan": "https://celoscan.io/tx/0xa018c500c6111950d6e163a988abeebc638e842d299bd7555aa2dc0558cd5d42",
+      "buyer": "0x132cB6f36f69ca96E5aEb84988DF03184F2957d1",
+      "team": null,
+      "usdtIn": "8000000",
+      "xaut0Out": "2210",
+      "usdtIn_display": "8",
+      "xaut0Out_display": "0.00221",
+      "txFrom": "0x0b5B7ec235F2291396c63F4afc96599B4F70a9Dd",
+      "sentBy": "Autumn agent wallet",
+      "txTo": "0xAF140d0416A994Aebb3fA6212B16CE6700f09751",
+      "route": "Altana Orchestrator intent",
+      "buyerKind": "Altana wallet",
+      "buyerActiveAutumnSessions": 1,
+      "signingKey": {
+        "keyHash": "0xbe3e0e0f33f4af873601d6de775b87e6c8dbf1fefb10817192800d78e6214b8c",
+        "superAdmin": false,
+        "autumnAllowlist": true,
+        "allowlistReadFrom": "purchase block",
+        "spend": [
+          {
+            "token": "0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e",
+            "period": 2,
+            "limit": "8050000"
+          }
+        ],
+        "statusNow": "active"
+      },
+      "relayFee": {
+        "token": "0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e",
+        "amount": "19624",
+        "maxAmount": "19624",
+        "recipient": "0xaF089b4ECA94A4B2f51D8F5668cFf244f2c6C4bC"
+      },
+      "attribution": {
+        "tag": "celo_c24c5a65e5a3",
+        "outerCalldataEndsWithTag": true,
+        "tagOccurrencesInCalldata": 3,
+        "innerCalls": 2,
+        "innerCallsTagged": 2,
+        "verifyTx": {
+          "codes": [
+            "celo_c24c5a65e5a3"
+          ],
+          "schemaId": 0
+        },
+        "verifyTxCreditsUs": true
+      }
     }
   ],
   "conversions": [
@@ -1275,6 +1327,20 @@
       "amountOut": "9.917267",
       "usdtValue": "9917267",
       "usdtValue_display": "9.917267"
+    },
+    {
+      "block": "84241742",
+      "time": "2026-12-01T16:28:20.000Z",
+      "txHash": "0xc0321775e212ec7a410682459623305944a236adec8a3050aed1edd53ee8f0ad",
+      "celoscan": "https://celoscan.io/tx/0xc0321775e212ec7a410682459623305944a236adec8a3050aed1edd53ee8f0ad",
+      "wallet": "0x132cB6f36f69ca96E5aEb84988DF03184F2957d1",
+      "team": null,
+      "from": "CELO",
+      "amountIn": "1350",
+      "to": "USD₮",
+      "amountOut": "80.770677",
+      "usdtValue": "80770677",
+      "usdtValue_display": "80.770677"
     }
   ]
 }
