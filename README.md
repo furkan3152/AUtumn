@@ -40,8 +40,8 @@ gold goes to their wallet, not ours.
 | User | Wallet | What the chain shows |
 |---|---|---|
 | Musab ([@lynchinozoglu](https://x.com/lynchinozoglu)) | [`0x65B6…1140`](https://celoscan.io/address/0x65B6Be7f24aB649267A4F2e5Ac4fBf1b16B31140) | Five purchases, 22 to 25 November |
-| [@sayghostgirl_](https://x.com/sayghostgirl_) | [`0xe632…9A0e`](https://celoscan.io/address/0xe6327047575F4565a33c8F2d3FF4600493129A0e) | A purchase every day from 24 November |
-| [@azaztrader01](https://x.com/azaztrader01) | [`0x3B89…A4f7`](https://celoscan.io/address/0x3B891415513d4Ac18E671D4733a8f11A0Fb6A4f7) | Two purchases, 23 and 24 November |
+| GhostCrypto ([@sayghostgirl_](https://x.com/sayghostgirl_), [LinkedIn](https://www.linkedin.com/in/enis-%C3%A7avu%C5%9Fo%C4%9Flu-6a2229404/)) | [`0xe632…9A0e`](https://celoscan.io/address/0xe6327047575F4565a33c8F2d3FF4600493129A0e) | A purchase every day from 24 November |
+| azaztrader ([@azaztrader01](https://x.com/azaztrader01), [LinkedIn](https://www.linkedin.com/in/ozan-%C3%BCrper-b36080213/)) | [`0x3B89…A4f7`](https://celoscan.io/address/0x3B891415513d4Ac18E671D4733a8f11A0Fb6A4f7) | Two purchases, 23 and 24 November |
 
 Every purchase, with its date, amount and whether Celo's `verifyTx` credits
 it to our tag, is in [docs/usage.md](docs/usage.md).
