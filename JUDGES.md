@@ -5,6 +5,8 @@ every day or every week, into an Altana wallet that only the owner's passkey
 controls. The agent can only do what its session key allows: a USD₮ cap per
 period, two allowed calls and an expiry, all stored onchain.
 
+Demo video (95 s): https://youtu.be/qRJ0cZLqL8I
+
 Everything below is on Celo mainnet (chain 42220) and can be checked on the
 linked explorers. Numbers that change every day (purchases, buyers, volume)
 are not repeated here: they live in [docs/usage.md](docs/usage.md), which

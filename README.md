@@ -12,6 +12,7 @@ see [docs/passkeys.md](docs/passkeys.md))
 
 | | |
 |---|---|
+| Demo video | [95 s walkthrough on YouTube](https://youtu.be/qRJ0cZLqL8I): plan, limits, purchases, refusals, revoke |
 | Judges' guide | [JUDGES.md](JUDGES.md): what to check, in order, with links |
 | Agent wallet | [`0x0b5B…a9Dd`](https://celoscan.io/address/0x0b5B7ec235F2291396c63F4afc96599B4F70a9Dd), ERC-8004 [Agent #10098](https://8004scan.io/agents/celo/10098) |
 | Contract | `GoldBuyer` [`0xB279…B6A0`](https://celoscan.io/address/0xB279c4380557b319C42ef3B023Ac8C8b2d64B6A0) |
