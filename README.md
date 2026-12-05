@@ -56,7 +56,7 @@ approval replaces a purchase by hand every day or week for 12 weeks.
 | Musab ([@lynchinozoglu](https://x.com/lynchinozoglu)) | [`0x65B6…1140`](https://celoscan.io/address/0x65B6Be7f24aB649267A4F2e5Ac4fBf1b16B31140) | Five purchases, 22 to 25 November |
 | GhostCrypto ([@sayghostgirl_](https://x.com/sayghostgirl_), [LinkedIn](https://www.linkedin.com/in/enis-%C3%A7avu%C5%9Fo%C4%9Flu-6a2229404/)) | [`0xe632…9A0e`](https://celoscan.io/address/0xe6327047575F4565a33c8F2d3FF4600493129A0e) | A purchase every day from 24 November |
 | azaztrader ([@azaztrader01](https://x.com/azaztrader01), [LinkedIn](https://www.linkedin.com/in/ozan-%C3%BCrper-b36080213/)) | [`0x3B89…A4f7`](https://celoscan.io/address/0x3B891415513d4Ac18E671D4733a8f11A0Fb6A4f7) | Two purchases, 23 and 24 November |
-| Duygu Sergi ([@duygusergi](https://x.com/duygusergi), [LinkedIn](https://www.linkedin.com/in/duygusergi/)) | [`0x132c…57d1`](https://celoscan.io/address/0x132cB6f36f69ca96E5aEb84988DF03184F2957d1) | An 8 USD₮ daily plan from 1 December; first purchase [`0xa018…5d42`](https://celoscan.io/tx/0xa018c500c6111950d6e163a988abeebc638e842d299bd7555aa2dc0558cd5d42) |
+| Duygu Sergi ([@duygusergi](https://x.com/duygusergi), [LinkedIn](https://www.linkedin.com/in/duygusergi/)) | [`0x132c…57d1`](https://celoscan.io/address/0x132cB6f36f69ca96E5aEb84988DF03184F2957d1) | A purchase every day from 1 December: 8 USD₮ on her first plan ([`0xa018…5d42`](https://celoscan.io/tx/0xa018c500c6111950d6e163a988abeebc638e842d299bd7555aa2dc0558cd5d42)), then 12 USD₮ a day on a new plan from 2 December |
 
 Every purchase, with its date, amount and whether Celo's `verifyTx` credits
 it to our tag, is in [docs/usage.md](docs/usage.md).
@@ -133,7 +133,7 @@ Celo mainnet; regenerate it with `node scripts/proof.mjs`. It shows who sent
 each purchase and whether `verifyTx` credits it. Purchases by the team's own
 wallets are flagged and not counted as users, and the agent wallet is a
 sender, not a buyer. Wallets outside the team appear there as independent
-buyers, several of them with repeat purchases.
+buyers, each of them with two or more purchases.
 
 ## Deployed on Celo mainnet
 
