@@ -135,7 +135,7 @@ each purchase and whether `verifyTx` credits it. Purchases by the team's own
 wallets are flagged and not counted as users, and the agent wallet is a
 sender, not a buyer. Wallets outside the team appear there as independent
 buyers, each of them with two or more purchases. The session key each of
-them granted, and every revoke, is in [docs/sessions.md](docs/sessions.md).
+them granted is in [docs/sessions.md](docs/sessions.md).
 
 ## Deployed on Celo mainnet
 
@@ -177,9 +177,6 @@ capacity to 1,800 observations
   https://github.com/celo-org/attribution-tags/issues/30. The result for
   every purchase is the "Credited by `verifyTx`" column in
   [docs/usage.md](docs/usage.md).
-- **No paid service calls.** The agent makes no x402 or other paid calls to
-  services. Its only onchain action is the purchase, and the only money it
-  spends is the CELO gas for it.
 - **Purchase gas.** The agent wallet pays it in CELO: 339,272 gas, 0.0687 CELO
   (about 0.0037 USD₮) for `0x3497…53a9`. If it runs out of CELO, the agent
   cannot buy.
@@ -263,7 +260,7 @@ cd ../contracts && forge test                     # fork tests need a Celo RPC; 
 - [docs/mainnet-results.md](docs/mainnet-results.md): the 22 Nov 2026 mainnet runs, relay-sent and self-submitted
 - [docs/mainnet-run.md](docs/mainnet-run.md): runbook for the funded end-to-end run and the manual passkey checklist
 - [docs/usage.md](docs/usage.md): every purchase through GoldBuyer (generated)
-- [docs/sessions.md](docs/sessions.md): the session key grants and revokes of each user
+- [docs/sessions.md](docs/sessions.md): the session key each user granted
 - [docs/direct-submit.md](docs/direct-submit.md): submitting the Altana intent from the agent wallet, and the Orchestrator entry
 - [docs/altana-spike/RESULTS.md](docs/altana-spike/RESULTS.md): research before the build
 

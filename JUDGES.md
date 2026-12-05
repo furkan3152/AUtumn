@@ -44,7 +44,7 @@ are not repeated here: they live in [docs/usage.md](docs/usage.md), which
 | `GoldBuyer`, the only contract the agent may buy through (source verified on Sourcify) | [`0xB279c4380557b319C42ef3B023Ac8C8b2d64B6A0`](https://celoscan.io/address/0xB279c4380557b319C42ef3B023Ac8C8b2d64B6A0) |
 | Every purchase, with buyer, sender and whether `verifyTx` credits it | [docs/usage.md](docs/usage.md) and [docs/proof/purchases.json](docs/proof/purchases.json) |
 | Grant, purchase, refusals and revoke from the recorded runs | [docs/mainnet-results.md](docs/mainnet-results.md); the relay's recorded answers to the refused attempts are in [docs/runs/](docs/runs/) |
-| Each user's session key grants and revokes | [docs/sessions.md](docs/sessions.md) |
+| Each user's session key grants | [docs/sessions.md](docs/sessions.md) |
 
 Every agent purchase is one Altana intent, signed by the session key and
 sent by the agent wallet to Altana's Orchestrator with our ERC-8021 tag
