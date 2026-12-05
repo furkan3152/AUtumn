@@ -62,6 +62,17 @@ approval replaces a purchase by hand every day or week for 12 weeks.
 Every purchase, with its date, amount and whether Celo's `verifyTx` credits
 it to our tag, is in [docs/usage.md](docs/usage.md).
 
+What that has meant for them so far (5 Dec 2026, computed from
+[docs/usage.md](docs/usage.md)):
+
+- **No missed day.** GhostCrypto has a purchase on each of 11 consecutive
+  days and Duygu Sergi on each of 5: 100% of the days their plans covered.
+- **One approval, many purchases.** GhostCrypto's current plan has bought 9
+  times on a single passkey approval. A full 12-week daily plan is 84
+  purchases for that one approval.
+- **Low cost.** Fees took 0.45% of the 56 USD₮ Duygu Sergi spent: 0.15% to
+  Altana's relay and the pool's 0.3%. Autumn paid the gas.
+
 ## How it works
 
 1. You create an Altana wallet with a passkey and deposit USD₮, plus CELO for
