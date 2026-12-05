@@ -3,7 +3,9 @@
 Autumn buys a little tokenized gold (Tether Gold, XAUt0) with USD₮ on Celo,
 every day or every week, into an Altana wallet that only the owner's passkey
 controls. The agent can only do what its session key allows: a USD₮ cap per
-period, two allowed calls and an expiry, all stored onchain.
+period, two allowed calls (`USD₮.approve` and `GoldBuyer.buy`, plus the
+Orchestrator entry Altana adds to every session key) and an expiry, all
+stored onchain.
 
 Demo video (95 s): https://youtu.be/qRJ0cZLqL8I
 
@@ -77,9 +79,9 @@ sent by the agent wallet to Altana's Orchestrator with our ERC-8021 tag
 More than 350 tests across the packages; none needs secrets.
 
 ```bash
-cd core && npm test
-cd ../agent && npm test
-cd ../web && npm test && npm run typecheck
+cd core && npm ci && npm test
+cd ../agent && npm ci && npm test                       # builds core first if needed
+cd ../web && npm ci && npm test && npm run typecheck    # builds core and agent first if needed
 cd ../contracts && forge test   # fork tests need a Celo RPC; offline they are skipped and the unit tests still run
 ```
 

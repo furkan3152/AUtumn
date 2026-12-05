@@ -14,7 +14,9 @@
   "bin": { "autumn-agent": "./dist/cli.js" },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
+    "pretypecheck": "node ../scripts/build-deps.mjs core",
     "typecheck": "tsc --noEmit -p tsconfig.json",
+    "pretest": "node ../scripts/build-deps.mjs core",
     "test": "vitest run",
     "migrate": "node dist/cli.js migrate",
     "tick": "node dist/cli.js tick"
