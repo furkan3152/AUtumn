@@ -43,7 +43,8 @@ are not repeated here: they live in [docs/usage.md](docs/usage.md), which
 | Agent identity (ERC-8004, registered from the agent wallet) | [Agent #10098](https://8004scan.io/agents/celo/10098), registration [`0x66a0…182b`](https://celoscan.io/tx/0x66a0295db77343c5f0b05f50609f5014df5501802e71640f8230f3d127c2182b) |
 | `GoldBuyer`, the only contract the agent may buy through (source verified on Sourcify) | [`0xB279c4380557b319C42ef3B023Ac8C8b2d64B6A0`](https://celoscan.io/address/0xB279c4380557b319C42ef3B023Ac8C8b2d64B6A0) |
 | Every purchase, with buyer, sender and whether `verifyTx` credits it | [docs/usage.md](docs/usage.md) and [docs/proof/purchases.json](docs/proof/purchases.json) |
-| Grant, purchase, refusals and revoke from the recorded runs | [docs/mainnet-results.md](docs/mainnet-results.md) |
+| Grant, purchase, refusals and revoke from the recorded runs | [docs/mainnet-results.md](docs/mainnet-results.md); the relay's recorded answers to the refused attempts are in [docs/runs/](docs/runs/) |
+| Each user's session key grants and revokes | [docs/sessions.md](docs/sessions.md) |
 
 Every agent purchase is one Altana intent, signed by the session key and
 sent by the agent wallet to Altana's Orchestrator with our ERC-8021 tag
@@ -71,7 +72,8 @@ sent by the agent wallet to Altana's Orchestrator with our ERC-8021 tag
 | Altana prepares the intent, the agent wallet sends it with the tag last | `agent/src/directPrepared.ts`, `agent/src/production.ts` (`submitterFromEnv`) |
 | The ERC-8021 tag | `core/src/attribution.ts` |
 | Price floor that does not trust the caller (30-minute average) | `contracts/src/GoldBuyer.sol` |
-| Revoke and "Send out" with the passkey | `web/src/lib/autumn.live.ts` |
+| The passkey grant in the browser (`grantSession`) | `web/src/lib/autumn.live.ts` (`grantAndActivate`) |
+| Revoke (`revokeSession`) and "Send out" with the passkey | `web/src/lib/autumn.live.ts` (`revokeKey`) |
 | The usage report | `scripts/proof.mjs` |
 
 ## 5. Run the tests
@@ -83,6 +85,14 @@ cd core && npm ci && npm test
 cd ../agent && npm ci && npm test                       # builds core first if needed
 cd ../web && npm ci && npm test && npm run typecheck    # builds core and agent first if needed
 cd ../contracts && forge test   # fork tests need a Celo RPC; offline they are skipped and the unit tests still run
+```
+
+To regenerate the usage report from Celo mainnet yourself (read-only, no
+secrets, a few minutes on the public RPC):
+
+```bash
+cd core && npm ci && npm run build && cd ../agent && npm ci && cd ..
+node scripts/proof.mjs --out /tmp/autumn-proof
 ```
 
 ## 6. Limits
